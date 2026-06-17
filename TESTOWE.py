@@ -6,7 +6,7 @@ print("\n Zad ---- Choinki z progresją i spacjami \n ")
    ###
   ####
  #####
-
+fja'pfjs'gn'skng'skng'sngs'gns'ng'
 N = 5
 
 for i in range(N):  # wiersze
